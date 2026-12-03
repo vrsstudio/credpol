@@ -1,49 +1,94 @@
 [
- {
-    "name": "Explore Loans With Simple Applications!",
+  {
+    "name": "Need Cash Urgently? Apply Now!",
     "rating": 5,
     "odobrenie": "High",
     "age": "18 years and older",
-    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/banking-absa1.png",
-    "sum_one": "R 1,000 - R 500,000",
-    "url": "https://www.absa.co.za/personal/loans/for-myself/personal-loan/"
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/moneyhello.png",
+    "sum_one": "R 500 - R 75,000",
+    "url": "https://track-pdlp.com/h/1ru16af9859224aa7"
   },
 {
+    "name": "Need Money Today? Apply Online!",
+    "rating": 5,
+    "odobrenie": "High",
+    "age": "18 years and older",
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/creditnice.png",
+    "sum_one": "R 500 - R 90,000",
+    "url": "https://track-pdlp.com/h/1rtf6af9850f5352d"
+  },
+{
+    "name": "Quick Cash Loans – Apply in Minutes!",
+    "rating": 5,
+    "odobrenie": "High",
+    "age": "18 years and older",
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/crezu.png",
+    "sum_one": "R 500 - R 350,000",
+    "url": "https://track-pdlp.com/h/1r9d6af98556b8015"
+  },
+  {
     "name": "Find a Loan That Fits Your Budget!",
     "rating": 5,
     "odobrenie": "High",
     "age": "18 years and older",
-    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/Nedbank-Logo111.png",
-    "sum_one": "R 500 - R 400,000",
-    "url": "https://personal.nedbank.co.za/borrow/personal-loans.html"
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/creditifymx.png",
+    "sum_one": "R 500 - R 100,000",
+    "url": "https://track-pdlp.com/h/1s2r6af9857c2c58a"
   },
   {
-    "name": "Need Cash? Compare Loan Options Today!",
+    "name": "Cash for Your Everyday Needs!",
     "rating": 5,
     "odobrenie": "High",
     "age": "18 years and older",
-    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/Capitec_10000.png",
-    "sum_one": "R 1,000 - R 500,000",
-    "url": "https://www.capitecbank.co.za/personal/credit/personal-loan/"
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/binixmx.png",
+    "sum_one": "R 400 - R 80,000",
+    "url": "https://track-pdlp.com/h/1s336af985857949a"
   },
   {
-    "name": "Compare Personal Loans Online!",
+    "name": "Unexpected Bills? Find Cash Loans!",
     "rating": 5,
     "odobrenie": "High",
     "age": "18 years and older",
-    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/africanbank.png",
-    "sum_one": "R 1,000 - R 500,000",
-    "url": "https://www.africanbank.co.za/en/home/product-personal-loan/#"
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/letocredit.png",
+    "sum_one": "R 500 - R 90,000",
+    "url": "https://track-pdlp.com/h/1rn56af9855fbe14c"
   },
-  {
+ {
     "name": "Apply Online in Just a Few Steps!",
     "rating": 5,
     "odobrenie": "High",
+    "age": "20 years and older",
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/lendplusza.png",
+    "sum_one": "R 500 - R 45,000",
+    "url": "https://track-pdlp.com/h/1qvs6af9856ee08db"
+  },
+ {
+    "name": "Apply Online in Just a Few Steps!",
+    "rating": 5,
+    "odobrenie": "High",
+    "age": "20 years and older",
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/labuaymoneyza.png",
+    "sum_one": "R 500 - R 40,000",
+    "url": "https://track-pdlp.com/h/1s596af985a114c8c"
+  },
+ {
+    "name": "Need Financial Help? Apply Today!",
+    "rating": 5,
+    "odobrenie": "High",
     "age": "18 years and older",
-    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/fnbvvvbank.png",
-    "sum_one": "R 500 - R 450,000",
-    "url": "https://www.fnb.co.za/loans/personal-loan.html"
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/dengoza.png",
+    "sum_one": "R 500 - R 180,000",
+    "url": "https://track-pdlp.com/h/1s196af9853d6c76b"
+  },
+ {
+    "name": "Apply for a Loan From Your Phone!",
+    "rating": 5,
+    "odobrenie": "High",
+    "age": "18 years and older",
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/finpugmx.png",
+    "sum_one": "R 500 - R 270,000",
+    "url": "https://track-pdlp.com/h/1r596af9854777181"
   }
-
+  
   
 ]
